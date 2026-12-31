@@ -1,0 +1,14 @@
+node_modules/
+.svelte-kit/
+build/
+data/
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.mp4
+*.part
+
+dist/
+tools/
+release/

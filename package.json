@@ -1,0 +1,30 @@
+{
+  "name": "video-vault",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build && node scripts/build-main.mjs",
+    "start": "electron .",
+    "check": "svelte-check --tsconfig ./tsconfig.json && tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "dev": "npm run build && electron .",
+    "package:win": "npm run build && node scripts/package-win.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^6.2.1",
+    "@types/node": "^24.0.0",
+    "svelte": "^5.43.0",
+    "svelte-check": "^4.3.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.0",
+    "electron": "45.8.3",
+    "esbuild": "^0.28.2"
+  },
+  "productName": "Video Vault",
+  "description": "Biblioteca local personal de videos autorizados",
+  "main": "dist/main/index.js"
+}
